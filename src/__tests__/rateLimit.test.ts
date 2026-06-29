@@ -1,4 +1,7 @@
 import request from "supertest";
+
+process.env.STABLEROUTE_TEST_RATE_LIMIT = "1";
+
 import app from "../index";
 
 // Each test advances the clock by 120 s relative to the previous test's
